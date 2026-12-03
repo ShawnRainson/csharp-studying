@@ -1,0 +1,15 @@
+D:\csharp-studying\Day12\bin\Debug\net10.0\Day12.exe
+D:\csharp-studying\Day12\bin\Debug\net10.0\Day12.deps.json
+D:\csharp-studying\Day12\bin\Debug\net10.0\Day12.runtimeconfig.json
+D:\csharp-studying\Day12\bin\Debug\net10.0\Day12.dll
+D:\csharp-studying\Day12\bin\Debug\net10.0\Day12.pdb
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.AssemblyInfoInputs.cache
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.AssemblyInfo.cs
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.csproj.CoreCompileInputs.cache
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.sourcelink.json
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.dll
+D:\csharp-studying\Day12\obj\Debug\net10.0\refint\Day12.dll
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.pdb
+D:\csharp-studying\Day12\obj\Debug\net10.0\Day12.genruntimeconfig.cache
+D:\csharp-studying\Day12\obj\Debug\net10.0\ref\Day12.dll
